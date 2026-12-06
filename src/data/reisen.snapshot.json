@@ -1,109 +1,7 @@
 {
- "fetchedAt": "2026-11-24T12:02:49.483Z",
+ "fetchedAt": "2026-12-06T02:05:09.823Z",
  "source": "snapshot",
  "trips": [
-  {
-   "slug": "nikolausfahrt-zum-harzer-jodlermeister",
-   "title": "Nikolausfahrt \"Zum Harzer Jodlermeister\"",
-   "subtitle": "geeignet für Gruppen",
-   "isNew": false,
-   "teaser": "Ausflug zum &quot;Harzer Jodlermeister&quot; in den Ostharz nach Treseburg. Zum Mittag wird ein Gänsebraten mit Beilagen serviert.",
-   "categories": [
-    "gruppenreise",
-    "tagesfahrten",
-    "weihnachtszeit"
-   ],
-   "countries": [
-    "Deutschland"
-   ],
-   "images": [],
-   "usesFallbackImage": true,
-   "days": 1,
-   "priceFrom": 89,
-   "priceLabel": "pro Person",
-   "variants": [
-    {
-     "id": 2322,
-     "cmsPath": "/reise/2322_Nikolausfahrt_Zum_Harzer_Jodlermeister_",
-     "start": "2026-12-06",
-     "end": "2026-12-06",
-     "days": 1,
-     "dateLabel": "Sonntag 06.12.2026",
-     "status": "verfuegbar",
-     "prices": [
-      {
-       "label": "pro Person",
-       "amount": 89
-      }
-     ],
-     "extras": [],
-     "stops": [
-      {
-       "time": "08:00 Uhr",
-       "place": "Betriebshof, Apollostr. 10, 30952 Ronnenberg"
-      },
-      {
-       "time": "08:20 Uhr",
-       "place": "Woermannstr. Bunker"
-      },
-      {
-       "time": "08:45 Uhr",
-       "place": "Leinhausen, Bahnhof"
-      },
-      {
-       "time": "09:30 Uhr",
-       "place": "ZOB Hannover"
-      }
-     ],
-     "stopsNote": "Weitere Abfahrtsorte auf Anfrage.",
-     "services": [
-      "Busfahrt",
-      "Gänsebraten",
-      "Weihnachtliche musikalische Reise",
-      "Kaffeegedeck ( 1 Stück Torte, Kaffee/Tee \"satt\" )",
-      "Geschenk"
-     ],
-     "sections": [
-      {
-       "key": "verlauf",
-       "title": "Reiseinformation",
-       "html": "Nach dem Mittagessen erwartet Sie eine &quot;Weihnachtliche musikalische Reise&quot; mit Jodlern, Martina &amp; Andreas...., Programm und Bescherung.<br>Bevor wir die Heimreise antreten, stärken Sie sich noch bei Kaffee &amp; Kuchen."
-      }
-     ],
-     "minParticipants": 30,
-     "maxParticipants": 50,
-     "cancellation": {
-      "name": "Stornostaffel B",
-      "rows": [
-       {
-        "period": "bis 45. Tag",
-        "fee": "0%"
-       },
-       {
-        "period": "44. bis 29. Tag",
-        "fee": "0%"
-       },
-       {
-        "period": "28. bis 15. Tag",
-        "fee": "30%"
-       },
-       {
-        "period": "14. bis 7. Tag",
-        "fee": "50%"
-       },
-       {
-        "period": "6. bis 2. Tag",
-        "fee": "80%"
-       },
-       {
-        "period": "1. bis 1. Tag",
-        "fee": "90%"
-       }
-      ]
-     }
-    }
-   ]
-  },
   {
    "slug": "polenmarkt-slubice",
    "title": "Polenmarkt Slubice",
@@ -491,15 +389,6 @@
  ],
  "categories": [
   {
-   "slug": "gruppenreise",
-   "cmsName": "Gruppenreise",
-   "label": "Für Gruppen",
-   "kind": "reiseart",
-   "tripIds": [
-    2322
-   ]
-  },
-  {
    "slug": "polenmarkt",
    "cmsName": "Polenmarkt",
    "label": "Polenmarkt",
@@ -517,7 +406,6 @@
    "label": "Tagesfahrten",
    "kind": "reiseart",
    "tripIds": [
-    2322,
     2294,
     2334,
     2337,
@@ -526,21 +414,11 @@
    ]
   },
   {
-   "slug": "weihnachtszeit",
-   "cmsName": "Weihnachtszeit",
-   "label": "Weihnachtszeit",
-   "kind": "reiseart",
-   "tripIds": [
-    2322
-   ]
-  },
-  {
    "slug": "deutschland",
    "cmsName": "Deutschland",
    "label": "Deutschland",
    "kind": "land",
    "tripIds": [
-    2322,
     2337
    ]
   },
