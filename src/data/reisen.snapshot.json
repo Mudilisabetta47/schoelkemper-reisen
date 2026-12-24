@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-12T11:21:13.181Z",
+ "fetchedAt": "2026-12-24T15:50:51.475Z",
  "source": "snapshot",
  "trips": [
   {
@@ -56,7 +56,13 @@
      "services": [
       "Busfahrt"
      ],
-     "sections": [],
+     "sections": [
+      {
+       "key": "verlauf",
+       "title": "Reiseinformation",
+       "html": "<p>1. Tag &gt; Cochem</p>Im Bus reisen Sie entspannt an die Mosel in die malerische Weinstadt Cochem. Hier können Sie bei einem Bummel die schönsten Ecken des Ortes kennenlernen. Im Anschluss erfolgt die Weiterfahrt nach Ellenz-Poltersdorf, wo Sie im Hotel Vergissmeinnicht zum Abendessen und zur Übernachtung erwartet werden.<br><br><p>2. Tag &gt; Moselrundfahrt</p>Heute unternehmen Sie eine panoramareiche Fahrt entlang der steilen Weinberge mit einem ausgiebigen Aufenthalt im idyllischen Bernkastel. Zurück im Hotel lassen Sie den erlebnisreichen Tag nach dem Abendessen bei einem guten Glas Moselwein und musikalischer Unterhaltung gemütlich ausklingen.<br><br><p>3. Tag &gt; Trier</p>Ihr heutiger Ausflug führt Sie nach Trier, in die älteste Stadt Deutschlands. Bei einem informativen Stadtrundgang entdecken Sie beeindruckende historische Bauwerke wie die berühmte Porta Nigra und die Kaiserthermen. Am Abend tauchen Sie tief in die Weinkultur der Region ein und genießen eine gesellige Weinprobe auf einem Weingut.<br><br><p>4. Tag &gt; Koblenz</p>Nach dem Frühstück treten Sie die erste Etappe der Rückreise an und fahren entlang der Mosel nach Koblenz. Dort besuchen Sie das berühmte Deutsche Eck, wo Mosel und Rhein zusammenfließen, und haben anschließend Zeit zur freien Verfügung. Danach treten Sie die Heimreise an."
+      }
+     ],
      "minParticipants": 35,
      "maxParticipants": 56,
      "cancellation": {
@@ -319,9 +325,117 @@
      }
     }
    ]
+  },
+  {
+   "slug": "genussvolle-tage-an-der-mosel",
+   "title": "Genussvolle Tage an der Mosel",
+   "subtitle": "Weinberge, Fachwerkromantik und gemütliche Abende in Ellenz-Poltersdorf",
+   "isNew": false,
+   "teaser": "<p>Die Mosel gilt als eine der abwechs&shy;lungs&shy;reich&shy;sten und schön&shy;sten Fluss&shy;regionen Mit&shy;teleuropas. Unter dem Namen „la Moselle&quot; ent&shy;springt sie in den ostf&shy;ran&shy;zösischen Voge&shy;sen: Am Col de Bus&shy;sang liegt ihre mit Granitp&shy;lat&shy;ten ein&shy;gefas&shy;ste Quelle auf 735 Metern Höhe - hier noch ein unschein&shy;bares kleines Rinn&shy;sal.</p> <p>Doch auf ihrem 544 Kilometer lan&shy;gen Weg bis zur Mün&shy;dung in den Rhein wird sie von zahlreichen Nebe&shy;nflüs&shy;sen gespeist, bis „la Moselle&quot; ab Thion&shy;ville schließ&shy;lich zu einer statt&shy;lichen Was&shy;ser&shy;straße für große Schiffe heran&shy;wächst.</p>",
+   "categories": [
+    "mehrtagesfahrten"
+   ],
+   "countries": [
+    "Deutschland"
+   ],
+   "images": [],
+   "usesFallbackImage": true,
+   "days": 4,
+   "priceFrom": 595,
+   "priceLabel": "ab, Unterbringung im Doppelzimmer (inkl. HP)",
+   "variants": [
+    {
+     "id": 2338,
+     "cmsPath": "/reise/2338_Genussvolle_Tage_an_der_Mosel",
+     "start": "2027-09-03",
+     "end": "2027-09-06",
+     "days": 4,
+     "dateLabel": "Fr 03.09. - Mo 06.09.2027",
+     "status": "verfuegbar",
+     "prices": [
+      {
+       "label": "Unterbringung im Doppelzimmer (inkl. HP)",
+       "amount": 595
+      },
+      {
+       "label": "Unterbringung im Einzelzimmer (inkl. HP)",
+       "amount": 660
+      }
+     ],
+     "extras": [],
+     "stops": [
+      {
+       "time": "06:30 Uhr",
+       "place": "Betriebshof, Apollostr. 10, 30952 Ronnenberg"
+      },
+      {
+       "time": "07:30 Uhr",
+       "place": "ZOB Hannover"
+      }
+     ],
+     "stopsNote": "Weitere Abfahrtsorte auf Anfrage.",
+     "services": [
+      "Busfahrt",
+      "3x Übernachtung / Frühstück im DZ",
+      "3x Abendessen (Buffet)",
+      "2x Ganztagesführung",
+      "1x Schifffahrt",
+      "1x Weinprobe im Weingut",
+      "1x Tanzabend mit Livemusik"
+     ],
+     "sections": [
+      {
+       "key": "verlauf",
+       "title": "Reiseinformation",
+       "html": "<p>1. Tag &gt; Cochem</p>Im Bus reisen Sie entspannt an die Mosel in die malerische Weinstadt Cochem. Hier können Sie bei einem Bummel die schönsten Ecken des Ortes kennenlernen. Im Anschluss erfolgt die Weiterfahrt nach Ellenz-Poltersdorf, wo Sie im Hotel Vergissmeinnicht zum Abendessen und zur Übernachtung erwartet werden.<br><br><p>2. Tag &gt; Moselrundfahrt</p>Heute unternehmen Sie eine panoramareiche Fahrt entlang der steilen Weinberge mit einem ausgiebigen Aufenthalt im idyllischen Bernkastel. Zurück im Hotel lassen Sie den erlebnisreichen Tag nach dem Abendessen bei einem guten Glas Moselwein und musikalischer Unterhaltung gemütlich ausklingen.<br><br><p>3. Tag &gt; Trier</p>Ihr heutiger Ausflug führt Sie nach Trier, in die älteste Stadt Deutschlands. Bei einem informativen Stadtrundgang entdecken Sie beeindruckende historische Bauwerke wie die berühmte Porta Nigra und die Kaiserthermen. Am Abend tauchen Sie tief in die Weinkultur der Region ein und genießen eine gesellige Weinprobe auf einem Weingut.<br><br><p>4. Tag &gt; Koblenz</p>Nach dem Frühstück treten Sie die erste Etappe der Rückreise an und fahren entlang der Mosel nach Koblenz. Dort besuchen Sie das berühmte Deutsche Eck, wo Mosel und Rhein zusammenfließen, und haben anschließend Zeit zur freien Verfügung. Danach treten Sie die Heimreise an."
+      },
+      {
+       "key": "unterkunft",
+       "title": "Unterkunft",
+       "html": "Ihr Zuhause auf Zeit: Hotel &amp; Restaurant Vergissmeinnicht<br><br>Das Hotel und Restaurant Vergissmeinnicht in Ellenz-Poltersdorf begrüßt seine Gäste bereits seit 1961 in bevorzugter Lage am Ortseingang von Poltersdorf. Genießen Sie von der Terrasse aus den atemberaubenden Blick auf die malerische Mosel und die gegenüberliegende, imposante Burg Metternich. Durch die ideale Lage direkt am Wasser können Sie unmittelbar vor der Haustür zu entspannten Spaziergängen entlang des Flusses aufbrechen und die idyllische Weinlandschaft auf sich wirken lassen."
+      }
+     ],
+     "minParticipants": 25,
+     "maxParticipants": 45,
+     "cancellation": {
+      "name": "Stornostaffel C",
+      "rows": [
+       {
+        "period": "bis 45. Tag",
+        "fee": "0%"
+       },
+       {
+        "period": "44. bis 29. Tag",
+        "fee": "20%"
+       },
+       {
+        "period": "28. bis 15. Tag",
+        "fee": "50%"
+       },
+       {
+        "period": "14. bis 7. Tag",
+        "fee": "60%"
+       },
+       {
+        "period": "6. bis 2. Tag",
+        "fee": "80%"
+       }
+      ]
+     }
+    }
+   ]
   }
  ],
  "categories": [
+  {
+   "slug": "mehrtagesfahrten",
+   "cmsName": "Mehrtagesfahrten",
+   "label": "Mehrtagesfahrten",
+   "kind": "reiseart",
+   "tripIds": [
+    2338
+   ]
+  },
   {
    "slug": "polenmarkt",
    "cmsName": "Polenmarkt",
@@ -351,7 +465,8 @@
    "label": "Deutschland",
    "kind": "land",
    "tripIds": [
-    2337
+    2337,
+    2338
    ]
   },
   {
